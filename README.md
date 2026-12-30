@@ -1,6 +1,6 @@
 # Customer Behaviour & Segmentation Analysis
 
-An end-to-end customer analytics portfolio project using Python and Tableau to identify valuable customer groups, assess repeat purchasing, and inform customer retention strategies.
+An end-to-end customer analytics portfolio project using Python and Tableau to identify valuable customer groups, assess repeat purchasing, and inform customer retention strategies. 
 
 ## Interactive dashboard
 
